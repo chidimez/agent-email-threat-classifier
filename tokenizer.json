@@ -1,0 +1,6 @@
+{
+  "bert_name": "bert-base-uncased",
+  "max_length": 160,
+  "text_col": "text_combined",
+  "label_col": "label"
+}
